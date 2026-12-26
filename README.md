@@ -51,7 +51,7 @@ Other files are refused, and the result is only offered if its MD5 is the one ab
 
 - [Dawid SQ6EMM](https://github.com/sq6emm/icom-custom-firmware): file format, tools, bootloader and start screen code, MIT license (`docs/LICENSE-SQ6EMM`)
 - [Barlow](https://github.com/jpt/barlow) by Jeremy Tribby, SIL Open Font License (`docs/fonts/OFL.txt`)
-- Everything else: Manfred DF4MC, MIT license (`docs/LICENSE-DF4MC`)
+- Manfred DF4MC: everything else, MIT license (`docs/LICENSE-DF4MC`)
 
 ## Disclaimer
 
