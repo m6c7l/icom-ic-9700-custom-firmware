@@ -19,11 +19,11 @@ All files stay on your computer.
 
 * **From Icom's version**
   * Input: `9700E150.dat` - MD5: `6f04fd2248ba39254ed01b30b52ce36a`
-  * Output: `9700E150_DF4MC.dat` - MD5: `b57fed5a2dc277011d8b349d01834893`
+  * Output: `9700E150_DF4MC.dat` - MD5: `3a3ad47cd3c287d528a85e91b3887a68`
 
 * **From SQ6EMM's version** - You can create this version with the [Icom firmware patcher](https://sq6emm.github.io/icom-custom-firmware/) and install SD card apps as described there.
   * Input: `9700E150_20261119v14.dat` - MD5: `348d1d6118c94e05df0b3027f2dbd103`
-  * Output: `9700E150_20261119v14_DF4MC.dat` - MD5: `3618a6a6626075bcb9d6299583ef1e21`
+  * Output: `9700E150_20261119v14_DF4MC.dat` - MD5: `6e201f9401c6eb0a7d00af7a10572121`
 
 Other files are refused, and the result is only offered if its MD5 is the one above.
 
