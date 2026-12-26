@@ -9,7 +9,7 @@ The patcher adds four features to the firmware of the Icom IC-9700 (E):
 - **Selectable display themes:** Amber, Blue, Icom (the original look) and Dark, chosen via Display Type
 - **Memory name in the scope:** the title bar shows the channel name instead of the words SPECTRUM SCOPE
 - **Wider scope spans:** 1, 2 and 3 MHz after 500 kHz
-- **Two band memory scan:** scans all channels of a band, then moves to the band the other receiver is not using
+- **Two band memory scan:** scans all channels of both bands the other receiver is not using
 
 ## Use
 
