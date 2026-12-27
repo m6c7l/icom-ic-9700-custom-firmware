@@ -3,6 +3,7 @@
 | Amber | Blue | Icom | Dark |
 |:---:|:---:|:---:|:---:|
 | <a href="docs/images/amber-dual.png"><img src="docs/images/amber-dual.png" width="200" alt="Amber theme"></a> | <a href="docs/images/blue-dual.png"><img src="docs/images/blue-dual.png" width="200" alt="Blue theme"></a> | <a href="docs/images/icom-dual.png"><img src="docs/images/icom-dual.png" width="200" alt="Icom theme"></a> | <a href="docs/images/dark-dual.png"><img src="docs/images/dark-dual.png" width="200" alt="Dark theme"></a> |
+| <a href="docs/images/amber-menu.png"><img src="docs/images/amber-menu.png" width="200" alt="Amber theme, main menu"></a> | <a href="docs/images/blue-menu.png"><img src="docs/images/blue-menu.png" width="200" alt="Blue theme, main menu"></a> | <a href="docs/images/icom-menu.png"><img src="docs/images/icom-menu.png" width="200" alt="Icom theme, main menu"></a> | <a href="docs/images/dark-menu.png"><img src="docs/images/dark-menu.png" width="200" alt="Dark theme, main menu"></a> |
 
 The patcher adds four features to the firmware of the Icom IC-9700 (E):
 
@@ -10,6 +11,8 @@ The patcher adds four features to the firmware of the Icom IC-9700 (E):
 - **Memory name in the scope:** the title bar shows the channel name instead of the words SPECTRUM SCOPE
 - **Wider scope spans:** 1, 2 and 3 MHz after 500 kHz
 - **Two band memory scan:** scans all channels of both bands the other receiver is not using
+
+In the centered scope view (CENTER), the labels at both band edges, such as -500k and +500k, are removed. The middle of the scale shows the unit instead, k or M. FIX and the other views with real frequencies keep their edge labels.
 
 ## Use
 
