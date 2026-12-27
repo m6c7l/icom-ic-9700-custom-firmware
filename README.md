@@ -10,7 +10,7 @@ The patcher adds five features to the firmware of the Icom IC-9700 (E):
 - **Selectable display themes:** Amber, Blue, Icom (the original look) and Dark, chosen via Display Type
 - **Memory name in the scope:** the title bar shows the channel name instead of the words SPECTRUM SCOPE
 - **Wider scope spans:** 1, 2 and 3 MHz after 500 kHz
-- **Expanded meter with finer resolution:** 47 segments instead of 31, and each transmit meter has its own scale
+- **Expanded meter:** 47 segments instead of 31, and each transmit meter has its own scale
 - **Two band memory scan:** scans all channels of both bands the other receiver is not using
 
 In the centered scope view (CENTER), the labels at both band edges, such as -500k and +500k, are removed. The middle of the scale shows the unit instead, k or M. FIX and the other views with real frequencies keep their edge labels.
