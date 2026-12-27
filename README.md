@@ -9,14 +9,14 @@ The patcher adds six features to the firmware of the Icom IC-9700 (E):
 
 - **Selectable display themes:** Amber, Blue, Icom (the original look) and Dark, chosen via Display Type
 - **Memory name in the scope:** the title bar shows the channel name instead of the words SPECTRUM SCOPE
-- **Wider scope spans:** 1, 2 and 3 MHz after 500 kHz
-- **Hidden scope keys:** with the scope open, a short press of M.SCOPE hides or shows the keys at the bottom, and the scope uses their space
+- **Wider scope spans:** 1, 2 and 3 MHz after 500 kHz (see Note 1)
+- **Hidden scope keys:** short press of M.SCOPE hides or shows the keys at the bottom (see Note 2)
 - **Expanded meter:** 47 segments instead of 31, and each transmit meter has its own scale
 - **Two band memory scan:** scans all channels of both bands the other receiver is not using
 
-In the centered scope view (CENTER), the labels at both band edges, such as -500k and +500k, are removed. The middle of the scale shows the unit instead, k or M. FIX and the other views with real frequencies keep their edge labels.
+Note 1: In the centered scope view (CENTER), the labels at both band edges, such as -500k and +500k, are removed. The middle of the scale shows the unit instead, k or M. FIX and the other views with real frequencies keep their edge labels.
 
-Holding M.SCOPE for 1 second opens or closes the scope, as before. Icom's mini scope no longer appears. The keys CENT/FIX and EXPD/SET are now called CEN/FIX and EXP/SET.
+Note 2: Holding M.SCOPE for 1 second opens or closes the scope, as before. Icom's mini scope no longer appears. The keys CENT/FIX and EXPD/SET are now called CEN/FIX and EXP/SET.
 
 ## Use
 
