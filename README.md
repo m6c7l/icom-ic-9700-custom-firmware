@@ -2,11 +2,6 @@
 
 <a href="https://m6c7l.github.io/ic9700/#video"><img src="docs/images/video.jpg" width="800" alt="Watch the video: the new features on a real IC-9700"></a>
 
-| Amber | Blue | Icom | Dark |
-|:---:|:---:|:---:|:---:|
-| <a href="docs/images/amber-dual.png"><img src="docs/images/amber-dual.png" width="200" alt="Amber theme"></a> | <a href="docs/images/blue-dual.png"><img src="docs/images/blue-dual.png" width="200" alt="Blue theme"></a> | <a href="docs/images/icom-dual.png"><img src="docs/images/icom-dual.png" width="200" alt="Icom theme"></a> | <a href="docs/images/dark-dual.png"><img src="docs/images/dark-dual.png" width="200" alt="Dark theme"></a> |
-| <a href="docs/images/amber-menu.png"><img src="docs/images/amber-menu.png" width="200" alt="Amber theme, main menu"></a> | <a href="docs/images/blue-menu.png"><img src="docs/images/blue-menu.png" width="200" alt="Blue theme, main menu"></a> | <a href="docs/images/icom-menu.png"><img src="docs/images/icom-menu.png" width="200" alt="Icom theme, main menu"></a> | <a href="docs/images/dark-menu.png"><img src="docs/images/dark-menu.png" width="200" alt="Dark theme, main menu"></a> |
-
 The patcher adds seven features to the firmware of the Icom IC-9700 (E):
 
 - **Selectable display themes:** Amber, Blue, Icom (the original look) and Dark, chosen via Display Type
