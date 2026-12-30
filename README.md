@@ -2,7 +2,7 @@
 
 <a href="https://m6c7l.github.io/ic9700/#video"><img src="docs/images/video.jpg" width="800" alt="Watch the video: the new features on a real IC-9700"></a>
 
-The patcher adds seven features to the firmware of the Icom IC-9700 (E):
+The patcher adds eight features to the firmware of the Icom IC-9700 (E):
 
 - **Selectable display themes:** Amber, Blue, Icom (the original look) and Dark, chosen via Display Type
 - **Memory name in the scope:** the title bar shows the channel name instead of the words SPECTRUM SCOPE
@@ -11,12 +11,15 @@ The patcher adds seven features to the firmware of the Icom IC-9700 (E):
 - **Thinner lines in the waterfall:** RBW menu with Narrow, Mid and Wide like on the IC-7610 (see Note 3)
 - **Expanded meter:** 47 segments instead of 31, and each transmit meter has its own scale
 - **Two band memory scan:** scans all channels of both bands the other receiver is not using
+- **CAT control of MAIN and SUB:** new CI-V command 29, like on the IC-7610 (see Note 4)
 
 Note 1: In the centered scope view (CENTER), the labels at both band edges, such as -500k and +500k, are removed. The middle of the scale shows the unit instead, k or M. FIX and the other views with real frequencies keep their edge labels.
 
 Note 2: Holding M.SCOPE for 1 second opens or closes the scope, as before. Icom's mini scope no longer appears. The keys CENT/FIX and EXPD/SET are now called CEN/FIX and EXP/SET.
 
 Note 3: Hold EXP/SET for 1 second to open the scope settings. RBW is on page 2, above VBW. Icom's firmware always uses Mid. In CENTER with a span of 2 MHz, Wide works like Mid.
+
+Note 4: `29 00` (MAIN) or `29 01` (SUB) in front of a normal CAT command controls this receiver, whichever is selected. All other commands work as before. See [CAT29.md](CAT29.md) for the commands and examples. `ic9700_cat29.py` tests it on the radio.
 
 > [!WARNING]
 > **Don't install Icom's version 1.60.**
@@ -35,11 +38,11 @@ All files stay on your computer.
 
 * **From Icom's version**
   * Input: `9700E150.dat` - MD5: `6f04fd2248ba39254ed01b30b52ce36a`
-  * Output: `9700E150_DF4MC.dat` - MD5: `717ec97df94319254c274e8a1d945df1`
+  * Output: `9700E150_DF4MC.dat` - MD5: `89a28e9baf75b5dff2482ce6ffce6239`
 
 * **From SQ6EMM's version** - You can create this version with the [Icom firmware patcher](https://sq6emm.github.io/icom-custom-firmware/) and install SD card apps as described there.
   * Input: `9700E150_20261119v14.dat` - MD5: `348d1d6118c94e05df0b3027f2dbd103`
-  * Output: `9700E150_20261119v14_DF4MC.dat` - MD5: `ed302f4efb3b5f22ecec268d4c63856e`
+  * Output: `9700E150_20261119v14_DF4MC.dat` - MD5: `22d63d673af2454fc27275e5f038b1d7`
 
 Other files are refused, and the result is only offered if its MD5 is the one above.
 
