@@ -79,7 +79,7 @@ SHARED = ('1656', '1A04')
 
 
 def setting(r, c, w, name, new):
-    o, w, where = 1 - r, w or c, '%s %s (29 0%d %s):' % (NAME[r], name, r, c)
+    o, w, where = 1 - r, w or c, '%s %s (29 0%d %s): ' % (NAME[r], name, r, c)
     old, other, sel = get(r, c), get(o, c), ask('07D2')
     if not old:
         return mark('refused')
