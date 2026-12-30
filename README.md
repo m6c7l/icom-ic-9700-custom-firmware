@@ -19,12 +19,13 @@ Note 2: Holding M.SCOPE for 1 second opens or closes the scope, as before. Icom'
 Note 3: Hold EXP/SET for 1 second to open the scope settings. RBW is on page 2, above VBW. Icom's firmware always uses Mid. In CENTER with a span of 2 MHz, Wide works like Mid.
 
 > [!WARNING]
-> **Don't install Icom's version 1.60 yet.**
+> **Don't install Icom's version 1.60.**
 > Icom says that the radio cannot go back to version 1.50 or older after the update to 1.60.
 > This patch only works with E 1.50, so you would lose it.
+> Icom has added a digital signature to 1.60. The radio may then refuse every patched firmware.
 > It is not known yet whether starting the previous firmware with the POWER key still works after 1.60.
 >
-> Icom lists only two main changes in 1.60: firmware updates over the network, and a better grid display for D-STAR pictures. For most users it is not worth updating.
+> The other changes Icom lists are small: firmware updates over the network, a better grid display for D-STAR pictures, a changed clock backup setting, and new rules for the network name. For most users it is not worth updating.
 
 ## Use
 
