@@ -1,8 +1,8 @@
-# Icom IC-9700 firmware patcher
+# Icom IC-9700 custom firmware patcher
 
 <a href="https://m6c7l.github.io/ic9700/#video"><img src="docs/images/video.jpg" width="800" alt="Watch the video: the new features on a real IC-9700"></a>
 
-The patcher adds eight features to the firmware of the Icom IC-9700 (E):
+This [custom firmware patcher](https://m6c7l.github.io/ic9700/) adds eight features to the firmware of the Icom IC-9700 (E):
 
 - **Selectable display themes:** Amber, Blue, Icom (the original look) and Dark, chosen via Display Type
 - **Memory name in the scope:** the title bar shows the channel name instead of the words SPECTRUM SCOPE
@@ -21,6 +21,8 @@ Note 3: Hold EXP/SET for 1 second to open the scope settings. RBW is on page 2, 
 
 Note 4: `29 00` (MAIN) or `29 01` (SUB) in front of a normal CAT command controls this receiver, whichever is selected. All other commands work as before. See [CAT29.md](CAT29.md) for the commands and examples. `ic9700_cat29.py` tests it on the radio.
 
+How all this was found and built, with examples to try on your own: [Inside the IC-9700 firmware](RE.md).
+
 > [!WARNING]
 > **Don't install Icom's version 1.60.**
 > Icom says that the radio cannot go back to version 1.50 or older after the update to 1.60.
@@ -32,7 +34,7 @@ Note 4: `29 00` (MAIN) or `29 01` (SUB) in front of a normal CAT command control
 
 ## Use
 
-Open my [Icom IC-9700 firmware patcher](https://m6c7l.github.io/ic9700/) in a current browser, choose your firmware file and save the result.
+Open my [Icom IC-9700 custom firmware patcher](https://m6c7l.github.io/ic9700/) in a current browser, choose your firmware file and save the result.
 
 All files stay on your computer.
 
