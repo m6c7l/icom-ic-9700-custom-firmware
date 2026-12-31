@@ -21,7 +21,7 @@ Note 3: Hold EXP/SET for 1 second to open the scope settings. RBW is on page 2, 
 
 Note 4: `29 00` (MAIN) or `29 01` (SUB) in front of a normal CAT command controls this receiver, whichever is selected. All other commands work as before. See [CAT29.md](CAT29.md) for the commands and examples. `ic9700_cat29.py` tests it on the radio.
 
-How all this was found and built, with examples to try on your own: [Inside the IC-9700 firmware](RE.md).
+How all this was found and built, with examples to try on your own: [RE.md](RE.md).
 
 > [!WARNING]
 > **Don't install Icom's version 1.60.**
