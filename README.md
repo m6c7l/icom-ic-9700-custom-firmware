@@ -1,8 +1,8 @@
-# Icom IC-9700 custom firmware patcher
+# Icom IC-9700 custom firmware
 
 <a href="https://m6c7l.github.io/ic9700/#video"><img src="docs/images/video.jpg" width="800" alt="Watch the video: the new features on a real IC-9700"></a>
 
-This [custom firmware patcher](https://m6c7l.github.io/ic9700/) adds eight features to the firmware of the Icom IC-9700 (E):
+This [firmware patcher](https://m6c7l.github.io/ic9700/) adds eight features to the firmware of the Icom IC-9700 (E):
 
 - **Selectable display themes:** Amber, Blue, Icom (the original look) and Dark, chosen via Display Type
 - **Memory name in the scope:** the title bar shows the channel name instead of the words SPECTRUM SCOPE
@@ -34,7 +34,7 @@ How all this was found and built, with examples to try on your own: [RE.md](RE.m
 
 ## Use
 
-Open my [Icom IC-9700 custom firmware patcher](https://m6c7l.github.io/ic9700/) in a current browser, choose your firmware file and save the result.
+Open my [Icom IC-9700 firmware patcher](https://m6c7l.github.io/ic9700/) in a current browser, choose your firmware file and save the result.
 
 All files stay on your computer.
 
